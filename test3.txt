@@ -1,1 +1,27 @@
-this is test 3 file
+1st step:
+    clone :
+        use the command: git clone _______
+
+2nd: 
+    move to folder : cd foldername
+
+3rd : 
+    to add a file created in vscode to github / to update changes from vscode file to github:
+
+        git add "file_name"
+        git commit --m "msg"
+        git push origin main
+
+4th:
+    to add a file created in github to vscode:
+
+        git pull
+
+5th :
+    to delete file n vscode n git:
+        
+        git add "file_name"
+        git commit --m "msg"
+        git push origin main
+
+        
